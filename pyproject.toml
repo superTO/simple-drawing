@@ -1,0 +1,11 @@
+[project]
+name = "drawing"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "keyboard>=0.13.5",
+    "opencv-python>=4.13.0.92",
+    "pydirectinput>=1.0.4",
+]
